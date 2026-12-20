@@ -1,0 +1,15 @@
+export type { CreateCompanyDomainRequest } from "./CreateCompanyDomainRequest.js";
+export type { CreateWorkspaceDomainRequest } from "./CreateWorkspaceDomainRequest.js";
+export type { DeleteCompanyDomainRequest } from "./DeleteCompanyDomainRequest.js";
+export type { DeleteWorkspaceDomainRequest } from "./DeleteWorkspaceDomainRequest.js";
+export type { FinalizeCompanyDomainRequest } from "./FinalizeCompanyDomainRequest.js";
+export type { FinalizeWorkspaceDomainRequest } from "./FinalizeWorkspaceDomainRequest.js";
+export type { GetCompanyDomainRequest } from "./GetCompanyDomainRequest.js";
+export type { GetWorkspaceDomainRequest } from "./GetWorkspaceDomainRequest.js";
+export type { ListWorkspaceDomainsRequest } from "./ListWorkspaceDomainsRequest.js";
+export type { SetCompanyPrimaryDomainRequest } from "./SetCompanyPrimaryDomainRequest.js";
+export type { SetWorkspacePrimaryDomainRequest } from "./SetWorkspacePrimaryDomainRequest.js";
+export type { VerifyCompanyDomainDnsRequest } from "./VerifyCompanyDomainDnsRequest.js";
+export type { VerifyCompanyDomainOwnershipRequest } from "./VerifyCompanyDomainOwnershipRequest.js";
+export type { VerifyWorkspaceDomainDnsRequest } from "./VerifyWorkspaceDomainDnsRequest.js";
+export type { VerifyWorkspaceDomainOwnershipRequest } from "./VerifyWorkspaceDomainOwnershipRequest.js";

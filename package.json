@@ -1,0 +1,39 @@
+{
+  "name": "@firma-dev/sdk",
+  "version": "1.46.1",
+  "description": "TypeScript SDK for the Firma e-signature API",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "firma",
+    "esignature",
+    "api",
+    "sdk",
+    "signing"
+  ],
+  "license": "MIT",
+  "homepage": "https://docs.firma.dev/guides/typescript-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Firma-esign/firma-typescript-sdk.git"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}

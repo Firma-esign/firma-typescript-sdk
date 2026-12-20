@@ -1,0 +1,16 @@
+export type { AddTemplateDocumentRequest } from "./AddTemplateDocumentRequest.js";
+export type { CreateTemplateRequest } from "./CreateTemplateRequest.js";
+export type { DeleteTemplateRequest } from "./DeleteTemplateRequest.js";
+export { DuplicateTemplateRequest } from "./DuplicateTemplateRequest.js";
+export type { GetTemplateRequest } from "./GetTemplateRequest.js";
+export type { ListTemplateFieldsRequest } from "./ListTemplateFieldsRequest.js";
+export type { ListTemplateRemindersRequest } from "./ListTemplateRemindersRequest.js";
+export type { ListTemplatesRequest } from "./ListTemplatesRequest.js";
+export type { ListTemplateUsersRequest } from "./ListTemplateUsersRequest.js";
+export type { PatchTemplateRequest } from "./PatchTemplateRequest.js";
+export type { PostTemplatesIdCopyRequest } from "./PostTemplatesIdCopyRequest.js";
+export type { RemoveTemplateDocumentRequest } from "./RemoveTemplateDocumentRequest.js";
+export type { ReorderTemplateDocumentsRequest } from "./ReorderTemplateDocumentsRequest.js";
+export type { ReplaceTemplateDocumentRequest } from "./ReplaceTemplateDocumentRequest.js";
+export type { UpdateTemplateDocumentRequest } from "./UpdateTemplateDocumentRequest.js";
+export { UpdateTemplateRequest } from "./UpdateTemplateRequest.js";
