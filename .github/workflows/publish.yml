@@ -60,7 +60,16 @@ jobs:
       - run: npm pack --dry-run
       - name: Stage on npm
         if: github.event_name == 'release'
-        run: npm stage publish
+        # npm refuses a pre-release version (one with a "-", e.g. 1.46.1-ci.1)
+        # without an explicit tag; it is staged under "next" so that a normal
+        # install (the "latest" tag) never picks it up.
+        run: |
+          set -euo pipefail
+          VERSION=$(node -p "require('./package.json').version")
+          case "$VERSION" in
+            *-*) npm stage publish --tag next ;;
+            *) npm stage publish ;;
+          esac
       - name: Summary
         if: github.event_name == 'release'
         run: |

@@ -1,6 +1,6 @@
 {
   "name": "@firma-dev/sdk",
-  "version": "1.46.1",
+  "version": "1.46.1-ci.1",
   "description": "TypeScript SDK for the Firma e-signature API",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
